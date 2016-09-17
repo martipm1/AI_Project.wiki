@@ -3,5 +3,7 @@ Space of Conflict: Two tribes share the same territory. Both tribes have differe
 # The Team
 
 **Martí Pinós Melo**
+
 **Alexis Cosano Rodríguez**
+
 **Sergi Pérez Crespo**
