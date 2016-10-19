@@ -6,20 +6,29 @@ Una tribu decide asentarse en lo que parece ser un territorio tranquilo, más es
 
 **○ Type of agents:**
 
-Tribe:
-* Hunters.
-* Collectors.
-* Villager (when hunters or collectors are resting).
+* Tribe:
+ * Hunters.
+ * Collectors.
 
-Animals:
-* Hervíboros: horses, ciervos y conejos.
-* Carnívoros: lobos.
-* Omnívoros: osos.
-* Mythic creatures: dragons
+* Animals:
+ * Deer.
+ * Rabbit.
+ * Wolf.
+ * Mythical creature.
 
 
 **○ List of Structures:**
 
+* **Tribe:** player has to build them. Then can be upgraded. Take more time to get created.
+ * Field: provides food.
+ * Blacksmith: provides more damage.
+ * Hostel: increases reporduction rate.
+ * Forge: increseases defense.
+
+* **Animals:** consume over uses.
+ * Fruit: provides damage.
+ * Tree/Spores: increases reporduction rate.
+ * Godly mountain dew: increases defense.
 
 **○ Atomic Behaviours:**
 
@@ -38,6 +47,8 @@ Player is able to build structures, using the resources the other villagers coll
 
 
 **○ Costs / Money sources:**
+
+Player gains money(godly power) based on the number of living being in the scene. The more animals and humans, the more money will recieve.
 
 Costs:
 * All structures the player can build.
